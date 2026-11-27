@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-27T06:48:13.774777+00:00",
+  "note": "原122项修改任务全部迁入，新增T11-01验收跟踪系统；21项自测、8项内容对账和44项初始浏览器检查通过。任务标题精简后待复验。原修改任务未开始，下一步T00-01。保存点不含源码备份。",
+  "source_backup": false,
+  "files": {
+    "docs/TASKS.md": "323fae007f48f0d76f63b71c33f32ffe4e7b76ebd3035905b9864a097bbc4cc4",
+    "docs/EXECUTION-PLAN.md": "4b2f58748e6eb47f14e759ab0c7a766dcdb9d35bd09e50a48bf1f6374541aabb",
+    "docs/TODO-MASTER.md": "0d4ba20fa2e2c2c0ae9d4a39e2098cece7968c7ed4faed7b8621f769d8af7bdc",
+    "docs/progress/config.json": "f0b346167e33c56a38bf5a046bff18e83cb33fc094a5731f096695c73b8868dd",
+    "docs/progress/current.json": "df0486fe0f96087eba64f49907dd326da2d42a85842c642a12ca765c33fba287",
+    "docs/progress/scope.json": "ed9f3098d9c2e13f47ba68e24121dbac5f83b36e3565acadff1c12218250a2bc",
+    "status.json": "087f596c653f40f97454de6aa149dbc463b9e42d6219992f316e89902e305105"
+  },
+  "evidence": [
+    {
+      "id": "result-contract-probe-v2",
+      "repository": "main",
+      "report": "docs/evidence/result-contract-probe-v2/report.json",
+      "report_sha256": "888f4418599f20248d88a990de889b45885754358775007f72b8d6d13ba6ec89",
+      "report_exists": true,
+      "passed": false
+    },
+    {
+      "id": "tracker-selftest",
+      "repository": "main",
+      "report": "docs/evidence/tracker-selftest/report.json",
+      "report_sha256": "7135bb5798531bb7918fac431411b2035d87c23a52392e7e771e4d58eff869a7",
+      "report_exists": true,
+      "passed": true
+    },
+    {
+      "id": "result-contract-initial-failure",
+      "repository": "main",
+      "report": "docs/evidence/result-contract-initial-failure/report.json",
+      "report_sha256": "66fe4cbca8d1d0b44bd1029d270aaa925c8db08f3135a9664585bd921ea2b6ee",
+      "report_exists": true,
+      "passed": false
+    }
+  ]
+}
