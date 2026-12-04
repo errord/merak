@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-04T03:14:18.910942+00:00",
+  "note": "最终合并检查按原始XML核算：库文档/迁移/API共3项，4个实际JAR测试类合计73项（ConsumerTest41、入口12、组合8、串联12），工具125项均通过；上一准备备注33为未核算前估计，以本保存点和main-integration摘要为准。728生产/测试/构建输入与已验收版本完全一致。完整原始证据及本次真实报告已单独本地归档，主分支仅分发源码测试中文文档及验证摘要。",
+  "source_backup": false,
+  "files": {
+    "docs/TASKS.md": "e5ba72752901b7850cc200e6f31def693ba68fb5a6e49d4259a3e858275e261b",
+    "docs/EXECUTION-PLAN.md": "d46dea1895bf592bb99a14597f353a4e80f6af7d1807b947abe4ba78067c372b",
+    "docs/TODO-MASTER.md": "bf59fdda72825e1e40e175a94dcc5a1e4594a435d82a402a5b6fa7e32a74434d",
+    "docs/progress/config.json": "03616844103d7ced330fefc7aab2c51dc311adf6d30c19378c88abc08a1725e7",
+    "docs/progress/current.json": "decb1d3ac39ea74c20ca6b21cab44b45d7e43116aa69163ae364801b03aca4e4",
+    "docs/progress/scope.json": "41f325c7c5d99f7bdf1072d4e595648c598ada248a49a20e8b36a7c559d46f3d",
+    "status.json": "5d275cfd0fcec86b06716077f7eee62f21b162af7cacad6659a7b3d2e2e42f8f"
+  },
+  "evidence": [
+    {
+      "id": "release-verification",
+      "repository": "main",
+      "report": "docs/evidence/release-verification/report.json",
+      "report_sha256": "f35c136ff67fa485e8beaa61ef4a70af304146fee7f856c1c103d476410bab2d",
+      "report_exists": true,
+      "passed": true
+    }
+  ]
+}
